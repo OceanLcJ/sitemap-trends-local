@@ -1,0 +1,21 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 数据库文件
+data/
+
+# 运行输出
+output/
+
+# 日志
+logs/
+run.log
+
+# 运行时状态
+state/
+
+# Node.js / 构建产物
+node_modules/
+dist/
+.wrangler/
